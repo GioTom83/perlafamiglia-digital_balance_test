@@ -1,0 +1,819 @@
+<!DOCTYPE html>
+<html lang="it" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Balance Test - Centro per la Famiglia Orzinuovi</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter per un look pulito e moderno -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .fade-in {
+            animation: fadeIn 0.4s ease-out forwards;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 min-h-screen flex flex-col justify-between">
+
+    <!-- Navbar / Header -->
+    <header class="bg-white border-b border-slate-100 sticky top-0 z-50">
+        <div class="max-w-6xl mx-auto px-4 py-4 flex flex-col sm:flex-row justify-between items-center gap-4">
+            <div class="flex items-center gap-3">
+                <!-- Logo del Centro per la Famiglia con URL alternativo fornito e fallback locale -->
+                <img src="https://i.postimg.cc/Bt9M5QLw/Logo-Centro-versione-alternativa.png" alt="Logo Centro per la Famiglia" class="h-14 w-auto object-contain" onerror="this.src='ICONA SITO ORZI 2.png'">
+                <div>
+                    <!-- Nome del centro reso come link cliccabile verso il sito ufficiale -->
+                    <a id="header-brand-link" href="https://www.perlafamiglia-orzinuovi.it/" target="_blank" class="group inline-block">
+                        <h1 id="header-brand-name" class="text-xl font-bold text-slate-800 leading-tight group-hover:text-indigo-600 transition-colors duration-150">Centro per la Famiglia</h1>
+                    </a>
+                    <p id="header-brand-dept" class="text-xs text-slate-500 font-medium tracking-wide uppercase">Supporto e Consulenza Digitale</p>
+                </div>
+            </div>
+            <div class="flex items-center gap-2">
+                <span class="inline-flex items-center px-3 py-1 rounded-full text-xs font-medium bg-emerald-50 text-emerald-700 border border-emerald-100">
+                    <span class="w-2 h-2 mr-1.5 bg-emerald-500 rounded-full animate-pulse"></span>
+                    Test Attivo
+                </span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content Container -->
+    <main class="flex-grow max-w-4xl w-full mx-auto px-4 py-8 md:py-12 flex flex-col justify-center">
+        
+        <!-- INTRO SCREEN -->
+        <section id="intro-screen" class="bg-white rounded-3xl p-6 md:p-10 shadow-xl border border-slate-100/80 max-w-3xl mx-auto w-full fade-in">
+            <div class="text-center mb-8">
+                <span class="text-indigo-600 font-bold text-xs uppercase tracking-widest px-3 py-1 bg-indigo-50 rounded-full">Digital Balance Test</span>
+                <h2 class="text-3xl md:text-4xl font-extrabold text-slate-900 mt-4 leading-tight">
+                    Qual è il tuo rapporto con lo Smartphone e i Social?
+                </h2>
+                <p class="text-slate-600 mt-4 text-base md:text-lg max-w-xl mx-auto">
+                    Scoprilo in 3 minuti. Questo test interattivo indaga le tue <strong>abitudini quotidiane</strong> e misura la tua <strong>consapevolezza</strong> sui meccanismi digitali. Al termine riceverai un feedback personalizzato e consigli pratici.
+                </p>
+            </div>
+
+            <!-- Griglia di presentazione benefici (Modificata: 2 colonne) -->
+            <div class="grid md:grid-cols-2 gap-6 mb-8 max-w-lg mx-auto">
+                <div class="p-4 rounded-2xl bg-slate-50 border border-slate-100 text-center">
+                    <div class="w-10 h-10 bg-indigo-100 text-indigo-600 rounded-xl flex items-center justify-center mx-auto mb-3">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2" />
+                        </svg>
+                    </div>
+                    <h3 class="font-semibold text-slate-800 text-sm">10 Domande Rapide</h3>
+                    <p class="text-xs text-slate-500 mt-1">Semplici scenari quotidiani e quiz di cultura digitale.</p>
+                </div>
+                
+                <div class="p-4 rounded-2xl bg-slate-50 border border-slate-100 text-center">
+                    <div class="w-10 h-10 bg-teal-100 text-teal-600 rounded-xl flex items-center justify-center mx-auto mb-3">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M11 3.055A9.003 9.003 0 1020.945 13H11V3.055z" />
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M20.488 9H15V3.512A9.025 9.025 0 0120.488 9z" />
+                        </svg>
+                    </div>
+                    <h3 class="font-semibold text-slate-800 text-sm">Report Profilo</h3>
+                    <p class="text-xs text-slate-500 mt-1">Grafico interattivo del tuo livello di dipendenza e conoscenza.</p>
+                </div>
+            </div>
+
+            <!-- Privacy Note -->
+            <div class="bg-indigo-50/50 rounded-2xl p-4 flex gap-3 items-start mb-8 text-left border border-indigo-100/30">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-indigo-600 shrink-0 mt-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+                </svg>
+                <div class="space-y-2">
+                    <p class="text-xs text-indigo-950/70 leading-relaxed">
+                        <strong>Rispetto della Privacy:</strong> Il test è completamente anonimo. I tuoi dati sensibili non verranno registrati o memorizzati senza il tuo esplicito consenso.
+                    </p>
+                    <p class="text-xs text-indigo-950/60 leading-relaxed italic border-t border-indigo-200/50 pt-2">
+                        I risultati di questo test hanno un valore puramente indicativo e non sostituiscono in alcun modo il parere, la diagnosi o la valutazione di un professionista qualificato.
+                    </p>
+                </div>
+            </div>
+
+            <!-- CTA Start Button -->
+            <div class="text-center">
+                <button onclick="startQuiz()" class="group inline-flex items-center gap-3 px-8 py-4 bg-indigo-600 hover:bg-indigo-700 text-white font-semibold text-lg rounded-2xl shadow-lg shadow-indigo-200 hover:shadow-xl hover:shadow-indigo-300 transition-all duration-300 transform active:scale-95 cursor-pointer">
+                    Inizia il Test Ora
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 group-hover:translate-x-1 transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+                    </svg>
+                </button>
+            </div>
+        </section>
+
+        <!-- QUIZ CONTAINER (Hidden at start) -->
+        <section id="quiz-screen" class="hidden bg-white rounded-3xl p-6 md:p-10 shadow-xl border border-slate-100/80 max-w-2xl mx-auto w-full fade-in">
+            <!-- Progress & Info Header -->
+            <div class="flex justify-between items-center mb-4">
+                <span id="question-category" class="px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-slate-100 text-slate-600">
+                    Categoria
+                </span>
+                <span id="question-counter" class="text-sm text-slate-400 font-semibold">
+                    Domanda 1 di 10
+                </span>
+            </div>
+
+            <!-- Progress Bar -->
+            <div class="w-full bg-slate-100 h-2.5 rounded-full mb-8 overflow-hidden">
+                <div id="progress-bar-fill" class="bg-gradient-to-r from-indigo-500 to-indigo-600 h-full rounded-full transition-all duration-300" style="width: 10%"></div>
+            </div>
+
+            <!-- Question and Answer Box -->
+            <div class="mb-8">
+                <h3 id="question-text" class="text-xl md:text-2xl font-bold text-slate-800 leading-snug">
+                    Domanda di esempio...
+                </h3>
+                <p id="question-subtext" class="text-slate-500 text-xs mt-1 italic hidden">Scegli la risposta più vicina alla tua realtà.</p>
+            </div>
+
+            <!-- Options (Loaded dynamically) -->
+            <div id="options-container" class="space-y-4 mb-8">
+                <!-- Buttons will be rendered here dynamically -->
+            </div>
+
+            <!-- Error message if no selection -->
+            <div id="error-message" class="hidden p-3 bg-rose-50 border border-rose-200 text-rose-600 text-sm rounded-xl mb-4 text-center">
+                Per favore, seleziona una risposta prima di procedere.
+            </div>
+
+            <!-- Navigation Buttons -->
+            <div class="flex justify-between items-center border-t border-slate-100 pt-6">
+                <button id="prev-btn" onclick="prevQuestion()" class="inline-flex items-center gap-2 px-5 py-3 text-sm font-semibold text-slate-500 hover:text-slate-800 bg-slate-100 hover:bg-slate-200 rounded-xl transition duration-200 cursor-pointer disabled:opacity-40 disabled:pointer-events-none" disabled>
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7" />
+                    </svg>
+                    Indietro
+                </button>
+                <button id="next-btn" onclick="nextQuestion()" class="inline-flex items-center gap-2 px-6 py-3 text-sm font-bold text-white bg-indigo-600 hover:bg-indigo-700 rounded-xl shadow-md hover:shadow-lg shadow-indigo-100 transition duration-200 cursor-pointer">
+                    Avanti
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
+                    </svg>
+                </button>
+            </div>
+        </section>
+
+        <!-- RESULTS SCREEN (Hidden at start) -->
+        <section id="results-screen" class="hidden bg-white rounded-3xl p-6 md:p-10 shadow-xl border border-slate-100/80 w-full max-w-4xl mx-auto fade-in">
+            <div class="text-center mb-8">
+                <span class="text-indigo-600 font-bold text-xs uppercase tracking-widest px-3 py-1 bg-indigo-50 rounded-full">Report Analitico</span>
+                <h2 class="text-3xl font-extrabold text-slate-900 mt-4 leading-tight">Il Tuo Profilo Digitale</h2>
+                <p class="text-slate-500 mt-2">Analisi integrata sul tuo utilizzo consapevole delle tecnologie.</p>
+            </div>
+
+            <div class="grid md:grid-cols-12 gap-8 items-stretch mb-10">
+                <!-- Colonna Profilo & Gauge -->
+                <div class="md:col-span-5 bg-slate-50 rounded-2xl p-6 border border-slate-100 flex flex-col justify-between text-center">
+                    <div>
+                        <span class="text-xs font-semibold text-slate-400 uppercase tracking-wider">Punteggio Complessivo</span>
+                        <!-- Visual Donut Gauge -->
+                        <div class="relative w-40 h-40 mx-auto my-4 flex items-center justify-center">
+                            <svg class="w-full h-full transform -rotate-90" viewBox="0 0 100 100">
+                                <!-- Background Circle -->
+                                <circle cx="50" cy="50" r="40" fill="transparent" stroke="#e2e8f0" stroke-width="10"></circle>
+                                <!-- Colored Circle (Modified dynamically by JS) -->
+                                <circle id="gauge-circle" cx="50" cy="50" r="40" fill="transparent" stroke="#4f46e5" stroke-width="10" stroke-dasharray="251.2" stroke-dashoffset="125" stroke-linecap="round" class="transition-all duration-1000 ease-out"></circle>
+                            </svg>
+                            <!-- Text in Center -->
+                            <div class="absolute flex flex-col items-center">
+                                <span id="gauge-score" class="text-3xl font-extrabold text-slate-800">50%</span>
+                                <span id="gauge-label" class="text-[10px] uppercase font-bold text-indigo-600 tracking-wider">Intermedio</span>
+                            </div>
+                        </div>
+
+                        <h3 id="profile-title" class="text-xl font-bold text-slate-800 mt-2">Digital Mindful</h3>
+                        <p id="profile-desc" class="text-slate-600 text-xs mt-2 leading-relaxed">
+                            Hai una buona consapevolezza della tua vita online ma ci sono alcuni punti ciechi in cui l'abitudine vince sull'intenzione.
+                        </p>
+                    </div>
+
+                    <!-- Punteggi di Categoria -->
+                    <div class="mt-6 border-t border-slate-200/80 pt-4 space-y-3">
+                        <div>
+                            <div class="flex justify-between text-xs font-semibold text-slate-600 mb-1">
+                                <span>🌿 Controllo Abitudini (Dipendenza)</span>
+                                <span id="habits-percent">60%</span>
+                            </div>
+                            <div class="w-full bg-slate-200 h-1.5 rounded-full overflow-hidden">
+                                <div id="habits-bar" class="bg-indigo-600 h-full rounded-full transition-all duration-1000" style="width: 60%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between text-xs font-semibold text-slate-600 mb-1">
+                                <span>🧠 Conoscenza e Teoria</span>
+                                <span id="knowledge-percent">40%</span>
+                            </div>
+                            <div class="w-full bg-slate-200 h-1.5 rounded-full overflow-hidden">
+                                <div id="knowledge-bar" class="bg-teal-500 h-full rounded-full transition-all duration-1000" style="width: 40%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Colonna Dettaglio & Feedback Costruttivo -->
+                <div class="md:col-span-7 flex flex-col justify-between">
+                    <div class="space-y-4">
+                        <h4 class="text-md font-bold text-slate-800 uppercase tracking-wide">Punti di Forza & Aree di Sviluppo:</h4>
+                        
+                        <!-- Punti di forza/debolezza personalizzati generati dinamicamente -->
+                        <div class="space-y-3" id="feedback-bullets-container">
+                            <!-- Inserito da JS -->
+                        </div>
+                    </div>
+
+                    <div class="mt-6 p-4 rounded-xl bg-indigo-50 border border-indigo-100/40">
+                        <h5 class="text-sm font-bold text-indigo-950 flex items-center gap-2">
+                            💡 Suggerimento pratico immediato:
+                        </h5>
+                        <p id="practical-tip-text" class="text-xs text-indigo-900/80 mt-1 leading-relaxed">
+                            Inserito dinamicamente...
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- SPECIALIST CALL-TO-ACTION SECTION -->
+            <div class="border-t border-slate-100 pt-8 mt-10">
+                <div class="bg-gradient-to-br from-indigo-900 to-slate-900 rounded-2xl p-6 md:p-8 text-white relative overflow-hidden shadow-lg">
+                    <!-- Decorazioni astratte di sfondo -->
+                    <div class="absolute right-0 bottom-0 w-64 h-64 bg-indigo-600 rounded-full mix-blend-multiply filter blur-3xl opacity-20 pointer-events-none"></div>
+                    <div class="absolute left-1/2 top-10 w-48 h-48 bg-teal-500 rounded-full mix-blend-multiply filter blur-3xl opacity-10 pointer-events-none"></div>
+
+                    <div class="relative z-10 grid md:grid-cols-12 gap-6 items-center">
+                        <div class="md:col-span-7">
+                            <span class="inline-block px-3 py-1 bg-teal-500/20 text-teal-300 rounded-full text-[10px] font-bold tracking-wider uppercase mb-2">
+                                Servizio Orientamento
+                            </span>
+                            <h3 class="text-xl md:text-2xl font-extrabold tracking-tight">
+                                Vuoi parlarne con un nostro professionista?
+                            </h3>
+                            <p id="cta-brand-desc" class="text-indigo-200 text-xs md:text-sm mt-2 leading-relaxed">
+                                Le abitudini consolidate e l'iperconnessione sono risposte naturali a piattaforme studiate per catturare l'attenzione. I professionisti del <strong>${CENTER_CONFIG.name}</strong> sono a tua disposizione per aiutare te e la tua famiglia a recuperare il proprio tempo e focalizzarsi sui reali bisogni relazionali quotidiani, lontano dagli schermi.
+                            </p>
+                        </div>
+
+                        <!-- Pulsante di Contatto Diretto (Sostituisce il form) -->
+                        <div class="md:col-span-5 bg-white/95 backdrop-blur-sm rounded-2xl p-6 text-slate-800 shadow-md flex flex-col justify-center items-center text-center">
+                            <h4 class="font-bold text-sm text-slate-900 mb-3">Vuoi un parere professionale?</h4>
+                            <p class="text-xs text-slate-600 mb-5 leading-relaxed">Prenota un colloquio orientativo presso la nostra sede o online.</p>
+                            
+                            <a href="https://www.perlafamiglia-orzinuovi.it/contatti/" target="_blank" class="w-full py-3 px-4 bg-emerald-600 hover:bg-emerald-700 text-white text-sm font-bold rounded-lg transition duration-200 shadow-md flex justify-center items-center gap-2">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
+                                </svg>
+                                Richiedi Appuntamento
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Bottone per ricominciare il test -->
+                <div class="text-center mt-6">
+                    <button onclick="restartTest()" class="text-slate-400 hover:text-indigo-600 text-xs font-semibold flex items-center gap-1.5 justify-center mx-auto transition cursor-pointer">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-3.5 w-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M4 4v5h.582m15.356 2A8.001 8.001 0 1121.21 4.89M9 11l3 3L22 4" />
+                        </svg>
+                        Ricomincia il test da capo
+                    </button>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-slate-900 text-slate-400 text-xs py-8 border-t border-slate-800">
+        <div class="max-w-6xl mx-auto px-4 flex flex-col md:flex-row justify-between items-center gap-6">
+            <div class="text-center flex flex-col items-center gap-3 w-full md:w-auto">
+                <img src="https://i.postimg.cc/Bt9M5QLw/Logo-Centro-versione-alternativa.png" alt="Logo Centro per la Famiglia" class="h-12 w-auto object-contain bg-white/10 p-1.5 rounded-lg" onerror="this.src='ICONA SITO ORZI 2.png'">
+                <div class="text-center">
+                    <!-- Nome del centro nel footer come link cliccabile -->
+                    <a id="footer-brand-link" href="https://www.perlafamiglia-orzinuovi.it/" target="_blank" class="hover:text-white transition-colors duration-150 block text-center">
+                        <p id="footer-brand-name" class="font-bold text-slate-200 text-sm text-center">Centro per la Famiglia</p>
+                        <p id="footer-brand-legal" class="text-slate-400 mt-0.5 font-normal lowercase text-center">soc. cooperativa sociale onlus</p>
+                    </a>
+                    <!-- Contatti resi singolarmente cliccabili -->
+                    <div id="footer-brand-contact" class="mt-2 text-slate-500 flex flex-wrap gap-x-2.5 gap-y-1 justify-center items-center">
+                        <a id="footer-link-address" target="_blank" class="hover:text-indigo-400 transition-colors duration-150 decoration-dotted hover:underline"></a>
+                        <span class="text-slate-700 hidden sm:inline">•</span>
+                        <a id="footer-link-phone" class="hover:text-indigo-400 transition-colors duration-150 hover:underline"></a>
+                        <span class="text-slate-700 hidden sm:inline">•</span>
+                        <a id="footer-link-email" class="hover:text-indigo-400 transition-colors duration-150 hover:underline"></a>
+                    </div>
+                </div>
+            </div>
+            <div class="flex gap-4 justify-center">
+                <a href="https://www.perlafamiglia-orzinuovi.it/chi-siamo/" target="_blank" class="hover:text-slate-200 transition">Chi siamo</a>
+                <span>•</span>
+                <a href="https://www.perlafamiglia-orzinuovi.it/" target="_blank" class="hover:text-slate-200 transition">Sito Web</a>
+                <span>•</span>
+                <a href="https://www.perlafamiglia-orzinuovi.it/contatti/" target="_blank" class="hover:text-slate-200 transition">Contatti</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // --- CONFIGURAZIONE REALE DEL CENTRO (ORZINUOVI) ---
+        const CENTER_CONFIG = {
+            name: "Centro per la Famiglia",
+            department: "Supporto e Consulenza Digitale",
+            fullName: "Centro per la Famiglia",
+            legalForm: "soc. cooperativa sociale onlus",
+            address: "via Tito Speri, 3 – Orzinuovi (BS)",
+            phone: "030 9444986",
+            email: "info@perlafamiglia-orzinuovi.it",
+            url: "https://www.perlafamiglia-orzinuovi.it/"
+        };
+
+        // Applica dinamicamente i dati di configurazione agli elementi HTML
+        function applyBranding() {
+            document.getElementById('header-brand-name').innerText = CENTER_CONFIG.name;
+            document.getElementById('header-brand-dept').innerText = CENTER_CONFIG.department;
+            document.getElementById('footer-brand-name').innerText = CENTER_CONFIG.fullName;
+            document.getElementById('footer-brand-legal').innerText = CENTER_CONFIG.legalForm;
+            
+            // Genera dinamicamente i link interattivi nel footer
+            const addressLink = document.getElementById('footer-link-address');
+            addressLink.innerText = CENTER_CONFIG.address;
+            addressLink.href = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(CENTER_CONFIG.address)}`;
+            
+            const phoneLink = document.getElementById('footer-link-phone');
+            phoneLink.innerText = `Tel: ${CENTER_CONFIG.phone}`;
+            phoneLink.href = `tel:${CENTER_CONFIG.phone.replace(/\s+/g, '')}`;
+            
+            const emailLink = document.getElementById('footer-link-email');
+            emailLink.innerText = `Email: ${CENTER_CONFIG.email}`;
+            emailLink.href = `mailto:${CENTER_CONFIG.email}`;
+            
+            // Imposta dinamicamente i collegamenti ipertestuali alle risorse ufficiali
+            document.getElementById('header-brand-link').href = CENTER_CONFIG.url;
+            document.getElementById('footer-brand-link').href = CENTER_CONFIG.url;
+            
+            // Personalizza dinamicamente anche il testo della CTA nei risultati
+            const ctaDescription = document.getElementById('cta-brand-desc');
+            if (ctaDescription) {
+                ctaDescription.innerHTML = `Le abitudini consolidate e l'iperconnessione sono risposte naturali a piattaforme studiate per catturare l'attenzione. I professionisti del <strong>${CENTER_CONFIG.name}</strong> sono a tua disposizione per aiutare te e la tua famiglia a recuperare il proprio tempo e focalizzarsi sui reali bisogni relazionali quotidiani, lontano dagli schermi.`;
+            }
+
+            // Testo di successo per l'invio modulo
+            const formSuccessText = document.getElementById('form-success-text');
+            if (formSuccessText) {
+                formSuccessText.innerHTML = `Grazie per averci contattato. Una referente della segreteria del <strong>${CENTER_CONFIG.name}</strong> di Orzinuovi prenderà in carico la tua richiesta e ti risponderà il prima possibile.`;
+            }
+        }
+
+        // Avvia l'applicazione e applica il branding all'avvio della pagina
+        window.onload = function() {
+            applyBranding();
+        };
+
+        // --- DATASET DELLE DOMANDE ---
+        const quizData = [
+            {
+                id: 1,
+                category: "Abitudini & Comportamenti",
+                question: "Qual è la prima cosa che fai di solito entro 10 minuti dal risveglio mattutino?",
+                options: [
+                    { text: "Accendo subito lo schermo per guardare notifiche, social o email.", points: 3, isCorrect: null },
+                    { text: "Controllo velocemente solo messaggi urgenti (WhatsApp/SMS).", points: 2, isCorrect: null },
+                    { text: "Faccio altro (colazione, igiene, stretching) e guardo il telefono più tardi.", points: 1, isCorrect: null }
+                ],
+                subtext: "Frequenza d'uso mattutino"
+            },
+            {
+                id: 2,
+                category: "Abitudini & Comportamenti",
+                question: "Dove posizioni solitamente lo smartphone durante la notte?",
+                options: [
+                    { text: "Sul letto, sotto il cuscino o sul comodino sempre acceso e attivo.", points: 3, isCorrect: null },
+                    { text: "Sul comodino vicino, ma impostato in modalità aereo o silenzioso.", points: 2, isCorrect: null },
+                    { text: "In un'altra stanza o comunque lontano dal letto, ricaricandosi fuori portata.", points: 1, isCorrect: null }
+                ],
+                subtext: "Igiene del sonno e vicinanza"
+            },
+            {
+                id: 3,
+                category: "Cultura & Consapevolezza",
+                question: "Cos'è la 'FOMO' (Fear of Missing Out), legata all'uso ossessivo dei social?",
+                options: [
+                    { text: "La paura inconscia di perdersi esperienze interessanti che amici o contatti stanno vivendo online.", points: 1, isCorrect: true },
+                    { text: "Un errore di sistema delle notifiche dei dispositivi iOS e Android.", points: 0, isCorrect: false },
+                    { text: "L'ansia generata esclusivamente dal vedere la batteria del cellulare al di sotto del 5%.", points: 0, isCorrect: false }
+                ],
+                subtext: "Nozioni di base del benessere digitale"
+            },
+            {
+                id: 4,
+                category: "Abitudini & Comportamenti",
+                question: "Ti capita mai di percepire lo smartphone vibrare o suonare per poi scoprire che non c'erano notifiche?",
+                options: [
+                    { text: "Sì, mi succede molto spesso. (Sindrome della vibrazione fantasma)", points: 3, isCorrect: null },
+                    { text: "Raramente, solo in periodi particolarmente intensi o stressanti.", points: 2, isCorrect: null },
+                    { text: "No, non mi succede quasi mai o mai.", points: 1, isCorrect: null }
+                ],
+                subtext: "Iper-attenzione neuronale"
+            },
+            {
+                id: 5,
+                category: "Abitudini & Comportamenti",
+                question: "Durante un pranzo, una cena o un momento conviviale con amici e partner, lo smartphone...",
+                options: [
+                    { text: "È sul tavolo accanto al piatto, pronto per essere guardato a ogni notifica.", points: 3, isCorrect: null },
+                    { text: "È in tasca o in borsa, ma lo prendo regolarmente se sento vibrare.", points: 2, isCorrect: null },
+                    { text: "È completamente riposto, silenziato e fuori dalla vista per tutta la durata.", points: 1, isCorrect: null }
+                ],
+                subtext: "Focus relazionale"
+            },
+            {
+                id: 6,
+                category: "Cultura & Consapevolezza",
+                question: "Quale importante neurotrasmettitore viene stimolato nel cervello dai 'Like' e dalle notifiche istantanee?",
+                options: [
+                    { text: "La Dopamina, che attiva il nostro sistema biologico di ricompensa e incentiva la ripetizione.", points: 1, isCorrect: true },
+                    { text: "L'Insulina, che regola gli zuccheri legati allo stress visivo.", points: 0, isCorrect: false },
+                    { text: "La Melatonina, che favorisce la stimolazione e l'attenzione diurna.", points: 0, isCorrect: false }
+                ],
+                subtext: "Fisiologia dell'attenzione"
+            },
+            {
+                id: 7,
+                category: "Abitudini & Comportamenti",
+                question: "Quando provi noia, ti ritrovi ad aprire le app social senza una reale necessità conscia?",
+                options: [
+                    { text: "Sì, spessissimo. Lo faccio in automatico senza nemmeno accorgermene.", points: 3, isCorrect: null },
+                    { text: "Qualche volta, soprattutto quando devo attendere qualcuno o un mezzo pubblico.", points: 2, isCorrect: null },
+                    { text: "No, apro le applicazioni solo quando decido intenzionalmente di farlo.", points: 1, isCorrect: null }
+                ],
+                subtext: "Abitudini inconsce"
+            },
+            {
+                id: 8,
+                category: "Cultura & Consapevolezza",
+                question: "Che cos'è il 'Phubbing'?",
+                options: [
+                    { text: "La pratica di fotografare costantemente il proprio cibo prima di mangiarlo.", points: 0, isCorrect: false },
+                    { text: "L'atto di ignorare il proprio interlocutore in una conversazione reale guardando lo smartphone.", points: 1, isCorrect: true },
+                    { text: "La disconnessione programmata dai social media per un intero weekend.", points: 0, isCorrect: false }
+                ],
+                subtext: "Terminologia sociologica moderna"
+            },
+            {
+                id: 9,
+                category: "Cultura & Consapevolezza",
+                question: "Perché l'uso prolungato dello schermo prima di dormire altera la qualità del sonno?",
+                options: [
+                    { text: "La luce blu degli schermi inibisce la sintesi della melatonina, simulando la luce diurna nel cervello.", points: 1, isCorrect: true },
+                    { text: "La frequência radio disturba i ritmi cardiaci della fase REM del sonno profondo.", points: 0, isCorrect: false },
+                    { text: "Aumenta la temperatura corporea delle mani a causa del surriscaldamento del dispositivo.", points: 0, isCorrect: false }
+                ],
+                subtext: "Fisiologia del riposo"
+            },
+            {
+                id: 10,
+                category: "Abitudini & Comportamenti",
+                question: "Se dovessi dimenticare a casa il cellulare per un giorno intero di attività non urgente, come ti sentiresti?",
+                options: [
+                    { text: "Molto ansioso/a, a disagio, teso/a e incapace di concentrarmi sul presente.", points: 3, isCorrect: null },
+                    { text: "Leggermente infastidito/a ma tranquillo/a, controllerei la situazione al rientro.", points: 2, isCorrect: null },
+                    { text: "Libero/a, rilassato/a e persino felice di questa sconnessione forzata.", points: 1, isCorrect: null }
+                ],
+                subtext: "Misurazione della dipendenza emotiva"
+            }
+        ];
+
+        // --- STATO DEL QUIZ ---
+        let currentQuestionIndex = 0;
+        let userAnswers = {}; // Salva l'indice selezionato per ogni domanda { [questionIndex]: optionIndex }
+
+        // Elementi DOM
+        const introScreen = document.getElementById('intro-screen');
+        const quizScreen = document.getElementById('quiz-screen');
+        const resultsScreen = document.getElementById('results-screen');
+        
+        const questionCategory = document.getElementById('question-category');
+        const questionCounter = document.getElementById('question-counter');
+        const progressBarFill = document.getElementById('progress-bar-fill');
+        const questionText = document.getElementById('question-text');
+        const questionSubtext = document.getElementById('question-subtext');
+        const optionsContainer = document.getElementById('options-container');
+        const errorMessage = document.getElementById('error-message');
+        
+        const prevBtn = document.getElementById('prev-btn');
+        const nextBtn = document.getElementById('next-btn');
+
+        // Avvia il quiz
+        function startQuiz() {
+            introScreen.classList.add('hidden');
+            quizScreen.classList.remove('hidden');
+            loadQuestion();
+        }
+
+        // Carica la domanda corrente
+        function loadQuestion() {
+            const currentQuestion = quizData[currentQuestionIndex];
+            
+            // Aggiorna contatori e progressi
+            questionCategory.innerText = currentQuestion.category;
+            // Personalizza stile categoria
+            if (currentQuestion.category.includes("Abitudini")) {
+                questionCategory.className = "px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-indigo-50 text-indigo-700 border border-indigo-100";
+            } else {
+                questionCategory.className = "px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-teal-50 text-teal-700 border border-teal-100";
+            }
+            
+            questionCounter.innerText = `Domanda ${currentQuestionIndex + 1} di ${quizData.length}`;
+            
+            const progressPercent = ((currentQuestionIndex + 1) / quizData.length) * 100;
+            progressBarFill.style.width = `${progressPercent}%`;
+
+            questionText.innerText = currentQuestion.question;
+            if (currentQuestion.subtext) {
+                questionSubtext.innerText = currentQuestion.subtext;
+                questionSubtext.classList.remove('hidden');
+            } else {
+                questionSubtext.classList.add('hidden');
+            }
+
+            // Pulisce l'errore
+            errorMessage.classList.add('hidden');
+
+            // Renderizza opzioni
+            optionsContainer.innerHTML = '';
+            currentQuestion.options.forEach((option, idx) => {
+                const isSelected = userAnswers[currentQuestionIndex] === idx;
+                
+                const optionBtn = document.createElement('button');
+                optionBtn.type = 'button';
+                optionBtn.className = `w-full text-left p-4 rounded-xl border-2 transition duration-200 cursor-pointer flex justify-between items-center group ${
+                    isSelected 
+                        ? 'border-indigo-600 bg-indigo-50/50 text-indigo-900 shadow-md' 
+                        : 'border-slate-200 hover:border-slate-300 bg-white text-slate-700 hover:bg-slate-50'
+                }`;
+                
+                // Evento click selezione
+                optionBtn.onclick = () => selectOption(idx);
+
+                // Struttura HTML interna
+                optionBtn.innerHTML = `
+                    <div class="flex items-center gap-3 pr-2">
+                        <span class="w-7 h-7 rounded-full flex items-center justify-center font-semibold text-xs transition duration-200 ${
+                            isSelected 
+                                ? 'bg-indigo-600 text-white' 
+                                : 'bg-slate-100 text-slate-500 group-hover:bg-slate-200'
+                        }">
+                            ${String.fromCharCode(65 + idx)}
+                        </span>
+                        <span class="text-sm md:text-base font-medium">${option.text}</span>
+                    </div>
+                    <div class="shrink-0">
+                        <span class="w-5 h-5 rounded-full border-2 flex items-center justify-center ${
+                            isSelected ? 'border-indigo-600 bg-indigo-600' : 'border-slate-300'
+                        }">
+                            ${isSelected ? '<span class="w-2 h-2 rounded-full bg-white"></span>' : ''}
+                        </span>
+                    </div>
+                `;
+                optionsContainer.appendChild(optionBtn);
+            });
+
+            // Configura pulsanti di navigazione
+            prevBtn.disabled = currentQuestionIndex === 0;
+            if (currentQuestionIndex === quizData.length - 1) {
+                nextBtn.innerHTML = `
+                    Calcola Risultati
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
+                    </svg>
+                `;
+            } else {
+                nextBtn.innerHTML = `
+                    Avanti
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
+                    </svg>
+                `;
+            }
+        }
+
+        // Seleziona un'opzione
+        function selectOption(idx) {
+            userAnswers[currentQuestionIndex] = idx;
+            errorMessage.classList.add('hidden');
+            loadQuestion();
+        }
+
+        // Vai alla domanda precedente
+        function prevQuestion() {
+            if (currentQuestionIndex > 0) {
+                currentQuestionIndex--;
+                loadQuestion();
+            }
+        }
+
+        // Vai alla domanda successiva
+        function nextQuestion() {
+            if (userAnswers[currentQuestionIndex] === undefined) {
+                errorMessage.classList.remove('hidden');
+                return;
+            }
+
+            if (currentQuestionIndex < quizData.length - 1) {
+                currentQuestionIndex++;
+                loadQuestion();
+            } else {
+                processResults();
+            }
+        }
+
+        // Calcola i punteggi ed elabora la pagina dei risultati
+        function processResults() {
+            quizScreen.classList.add('hidden');
+            resultsScreen.classList.remove('hidden');
+
+            let totalHabitScore = 0;   // Somma punti delle domande "Abitudini"
+            let maxHabitScore = 0;
+            let correctKnowledge = 0;   // Contatore risposte corrette di "Cultura"
+            let totalKnowledgeQuestions = 0;
+
+            quizData.forEach((q, qIdx) => {
+                const selectedOptIdx = userAnswers[qIdx];
+                const selectedOption = q.options[selectedOptIdx];
+
+                if (q.category.includes("Abitudini")) {
+                    totalHabitScore += selectedOption.points;
+                    maxHabitScore += 3; 
+                } else {
+                    totalKnowledgeQuestions++;
+                    if (selectedOption.isCorrect === true) {
+                        correctKnowledge++;
+                    }
+                }
+            });
+
+            // Calcolo percentuali
+            const minHabitScore = 6; 
+            const habitPercent = Math.round(100 - (((totalHabitScore - minHabitScore) / (maxHabitScore - minHabitScore)) * 100));
+            const knowledgePercent = Math.round((correctKnowledge / totalKnowledgeQuestions) * 100);
+
+            // Punteggio globale pesato
+            const globalScore = Math.round((habitPercent * 0.6) + (knowledgePercent * 0.4));
+
+            // Aggiorna Grafica Gauge Sfondo
+            const gaugeCircle = document.getElementById('gauge-circle');
+            const gaugeScoreText = document.getElementById('gauge-score');
+            const gaugeLabelText = document.getElementById('gauge-label');
+            
+            const strokeDashOffset = 251.2 - (251.2 * globalScore) / 100;
+            gaugeCircle.style.strokeDashoffset = strokeDashOffset;
+            gaugeScoreText.innerText = `${globalScore}%`;
+
+            // Configura il colore in base al risultato
+            let colorHex = "#10b981"; // Emerald
+            if (globalScore < 40) {
+                colorHex = "#f43f5e"; // Rose
+            } else if (globalScore < 75) {
+                colorHex = "#eab308"; // Amber
+            }
+            gaugeCircle.setAttribute('stroke', colorHex);
+
+            // Generazione profilo personalizzato
+            const profileTitle = document.getElementById('profile-title');
+            const profileDesc = document.getElementById('profile-desc');
+            const practicalTipText = document.getElementById('practical-tip-text');
+            const bulletsContainer = document.getElementById('feedback-bullets-container');
+
+            bulletsContainer.innerHTML = '';
+            let feedbackBullets = [];
+            
+            if (globalScore < 40) {
+                gaugeLabelText.innerText = "IPERCONNESSO";
+                gaugeLabelText.className = "text-[10px] uppercase font-bold text-rose-500 tracking-wider";
+                
+                profileTitle.innerText = "Profilo: Overwhelmed (Iperconnesso)";
+                profileTitle.className = "text-xl font-bold text-rose-600 mt-2";
+                profileDesc.innerText = "Lo smartphone e le notifiche stanno avendo una forte influenza sui ritmi quotidiani tuoi e dei tuoi familiari. Il flusso continuo di stimoli online rende difficile la disconnessione, influenzando potenzialmente il riposo notturno e i momenti di condivisione reale.";
+                
+                feedbackBullets = [
+                    { type: "warning", text: "<strong>Uso automatico:</strong> Tendi ad accedere allo smartphone in ogni piccolo momento di vuoto, togliendo spazio alla noia costruttiva e alla riflessione." },
+                    { type: "warning", text: "<strong>Qualità del sonno intaccata:</strong> L'esposizione serale prolungata inibisce i ritmi circadiani e ritarda il riposo biologico." },
+                    { type: "info", text: "<strong>Grande potenziale di miglioramento:</strong> Capire i meccanismi del design persuasivo ti aiuterà a riprendere gradualmente la guida delle tue azioni quotidiane." }
+                ];
+
+                practicalTipText.innerHTML = "Prova la regola del <strong>'Micro-Detox':</strong> tieni lo smartphone spento o fuori dalla stanza da letto nella prima mezz'ora del mattino e nell'ultima mezz'ora prima di coricarti. Sostituisci questo vuoto con un libro o un breve dialogo familiare.";
+
+            } else if (globalScore < 75) {
+                gaugeLabelText.innerText = "FUNAMBOLO";
+                gaugeLabelText.className = "text-[10px] uppercase font-bold text-amber-500 tracking-wider";
+                
+                profileTitle.innerText = "Profilo: Funambolo Digitale";
+                profileTitle.className = "text-xl font-bold text-amber-600 mt-2";
+                profileDesc.innerText = "Ti barcameni con alterne fortune tra impegni offline e mondo connesso. In molti contesti mantieni un'ottima consapevolezza del presente, ma sotto stress o nei momenti di noia, l'abitudine dello scroll compulsivo tende ad avere la meglio.";
+                
+                feedbackBullets = [
+                    { type: "success", text: "<strong>Buona sensibilità teorica:</strong> Conosci i principali meccanismi della dopamina e dell'economia dell'attenzione." },
+                    { type: "warning", text: "<strong>Confini labili nei momenti chiave:</strong> Fatichi a proteggere al 100% i momenti dedicati ai pasti, al riposo o alla socialità reale." },
+                    { type: "info", text: "<strong>Attenzione fluttuante:</strong> Dedicare piccoli confini fisici ai dispositivi può migliorare sensibilmente la qualità della concentrazione nello studio e sul lavoro." }
+                ];
+
+                practicalTipText.innerHTML = "Usa le impostazioni integrate sul <strong>'Tempo di utilizzo'</strong> o scarica un widget bloccante per impostare un limite di tempo giornaliero per le app social. Aiuterà la tua forza di volontà a riprendere il controllo senza fatica.";
+
+            } else {
+                gaugeLabelText.innerText = "MINDFUL";
+                gaugeLabelText.className = "text-[10px] uppercase font-bold text-emerald-500 tracking-wider";
+                
+                profileTitle.innerText = "Profilo: Navigatore Consapevole";
+                profileTitle.className = "text-xl font-bold text-emerald-600 mt-2";
+                profileDesc.innerText = "Complimenti! Mostri un rapporto sano, maturo e orientato alla persona nell'uso dello smartphone e delle tecnologie. Hai sviluppato ottimi confini relazionali e sai gestire il tuo tempo senza farti trascinare nei loop digitali.";
+                
+                feedbackBullets = [
+                    { type: "success", text: "<strong>Ottima igiene del sonno:</strong> Rispetti i ritmi naturali mantenendo lo smartphone a distanza durante le ore notturne." },
+                    { type: "success", text: "<strong>Presenza autentica:</strong> Sai dare priorità agli interlocutori in carne e ossa durante i pasti e i momenti conviviali." },
+                    { type: "info", text: "<strong>Consapevolezza attiva:</strong> La tua ottima gestione costituisce un punto di partenza ideale per progetti educativi o creativi di valore all'interno del tuo nucleo familiare." }
+                ];
+
+                practicalTipText.innerHTML = "Mantieni questo eccellente standard! Se vuoi fare un passo in più, prova a stabilire un <strong>'Digital Detox Domenicale'</strong> a cadenza mensile con tutta la tua famiglia per riscoprire il valore delle attività analogiche condivise.";
+            }
+
+            // Popola i bullet point dinamici
+            feedbackBullets.forEach(bullet => {
+                const li = document.createElement('div');
+                li.className = "flex gap-2.5 items-start text-xs md:text-sm text-slate-600";
+                
+                let icon = "";
+                if (bullet.type === "success") {
+                    icon = `<svg class="w-5 h-5 text-emerald-500 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>`;
+                } else if (bullet.type === "warning") {
+                    icon = `<svg class="w-5 h-5 text-rose-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"/></svg>`;
+                } else {
+                    icon = `<svg class="w-5 h-5 text-indigo-500 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>`;
+                }
+
+                li.innerHTML = `
+                    ${icon}
+                    <span>${bullet.text}</span>
+                `;
+                bulletsContainer.appendChild(li);
+            });
+
+            // Aggiorna valori barre orizzontali
+            document.getElementById('habits-percent').innerText = `${habitPercent}%`;
+            document.getElementById('habits-bar').style.width = `${habitPercent}%`;
+            
+            document.getElementById('knowledge-percent').innerText = `${knowledgePercent}%`;
+            document.getElementById('knowledge-bar').style.width = `${knowledgePercent}%`;
+        }
+
+        // Invio del form di contatto
+        function handleFormSubmit(event) {
+            event.preventDefault(); 
+            
+            const name = document.getElementById('form-name').value;
+            const contact = document.getElementById('form-contact').value;
+            
+            if (!name || !contact) {
+                return;
+            }
+
+            const form = document.getElementById('consultation-form');
+            const successContainer = document.getElementById('form-success-container');
+            
+            form.classList.add('hidden');
+            successContainer.classList.remove('hidden');
+        }
+
+        // Resetta il modulo di contatto per un nuovo invio
+        function resetContactForm() {
+            const form = document.getElementById('consultation-form');
+            const successContainer = document.getElementById('form-success-container');
+            
+            form.reset();
+            successContainer.classList.add('hidden');
+            form.classList.remove('hidden');
+        }
+
+        // Ricomincia il test
+        function restartTest() {
+            currentQuestionIndex = 0;
+            userAnswers = {};
+            
+            resultsScreen.classList.add('hidden');
+            quizScreen.classList.remove('hidden');
+            
+            resetContactForm();
+            loadQuestion();
+        }
+    </script>
+</body>
+</html>
